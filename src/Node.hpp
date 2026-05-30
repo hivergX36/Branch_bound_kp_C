@@ -6,11 +6,11 @@
 struct Node{
 
     int level; 
-    int weight; 
-    float profit;
+    float profit; 
+    float capacity;
  
 
-    Node(unsigned level, unsigned weight, float profit): level(level), weight(weight), profit(profit){}
+    Node(unsigned level, unsigned capacity, float profit): level(level), capacity(capacity), profit(profit){}
 
 
 
@@ -18,7 +18,7 @@ struct Node{
     
 void displayNode(){
 
-        std::cout << "Node: Level = " << level << ", Weight = " << weight << ", Profit = " << profit << std::endl;
+        std::cout << "Node: Level = " << level << ", Capacity = " << capacity << ", Profit = " << profit << std::endl;
     }
 
         
